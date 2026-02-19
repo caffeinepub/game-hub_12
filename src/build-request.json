@@ -1,0 +1,38 @@
+{
+  "kind": "build_request",
+  "title": "Change application URL/domain",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Update the application's deployment URL to use a different custom domain or subdomain",
+      "target": "unknown",
+      "source": {
+        "messageIds": [
+          "msg-current"
+        ],
+        "quotes": [
+          "Can you make a different url"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Application is accessible at a new URL",
+        "All existing functionality works at the new URL",
+        "Previous URL redirects to new URL or shows appropriate messaging"
+      ]
+    }
+  ],
+  "constraints": [
+    "Maintain all existing functionality during URL change",
+    "Preserve user data and authentication state"
+  ],
+  "nonGoals": [
+    "Changing the application's visual design",
+    "Modifying game data or backend logic",
+    "Altering the Xbox.com embed functionality"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

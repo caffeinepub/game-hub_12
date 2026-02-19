@@ -1,0 +1,21 @@
+{
+  "backend/main.mo": "Motoko actor defining a Game type and CRUD operations for managing games, including functions to add games, retrieve by ID/genre, get all games, and fetch top-rated games sorted by rating.",
+  "feature_evidence.json": "Feature evidence report documenting a deployment URL update feature with references to frontend/index.html and associated components and test IDs.",
+  "frontend-file-summaries.txt": "JSON-formatted summaries of frontend files describing the gaming-themed UI components, routing, data fetching hooks, and SEO-enhanced HTML entry point.",
+  "frontend/index.css": "Tailwind CSS configuration with custom CSS variables for light and dark themes using OKLCH color space, defining design tokens for backgrounds, borders, and UI elements.",
+  "frontend/index.html": "HTML entry point with comprehensive SEO meta tags including Open Graph and Twitter card metadata, theme color, and favicon references for the Game Hub application.",
+  "frontend/src/App.tsx": "Main React application component configuring TanStack Router with routes for home page, game detail page, and Xbox embed page, all wrapped in a shared Layout component.",
+  "frontend/src/components/GameCard.tsx": "Reusable game card component displaying game thumbnail, title, genre badge, description, and rating with hover effects and navigation to detail page.",
+  "frontend/src/components/GenreFilter.tsx": "Genre filter button group component allowing users to filter games by All, Action, Puzzle, Adventure, or Strategy with active state styling.",
+  "frontend/src/components/Layout.tsx": "Shared layout component with sticky header, hero banner, main content outlet, and footer containing external platform links, social links, and caffeine.ai attribution.",
+  "frontend/src/hooks/useActor.ts": "React hook managing the backend actor instance with authentication support, creating anonymous or authenticated actors based on Internet Identity and invalidating dependent queries on identity changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "React context and hook for Internet Identity authentication, managing login state, identity persistence, and AuthClient lifecycle with configurable options.",
+  "frontend/src/hooks/useQueries.ts": "Defines React Query hooks for fetching game data from the backend actor, including queries for all games, games by genre, individual games, and top-rated games.",
+  "frontend/src/index.css": "Defines Tailwind CSS configuration with custom CSS variables for a gaming-themed design system using OKLCH colors, including light/dark modes, custom utilities for glow effects, and imports the Orbitron font.",
+  "frontend/src/main.tsx": "Application entry point that sets up React Query and Internet Identity providers, then renders the App component into the DOM.",
+  "frontend/src/pages/GameDetailPage.tsx": "Displays detailed information for a single game including thumbnail, title, genre, rating, and description with loading and error states.",
+  "frontend/src/pages/HomePage.tsx": "Main page displaying a filterable grid of game cards with genre filtering, loading states, and empty state handling.",
+  "frontend/src/pages/XboxEmbedPage.tsx": "Embeds Xbox.com in an iframe with security sandbox attributes and displays a warning about potential embedding restrictions.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration extending the default theme with custom colors using OKLCH, gaming-themed fonts (Orbitron), custom animations, and glow effects.",
+  "project_state.json": "Project metadata tracking one existing feature for updating the application's deployment URL/domain, with no new feature requests or known issues."
+}

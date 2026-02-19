@@ -1,0 +1,13 @@
+{
+  "frontend/src/index.css": "Global styles with vibrant gaming theme using OKLCH colors (electric blue, neon purple, orange accents) for both light and dark modes, plus Orbitron display font and custom glow utilities.",
+  "frontend/tailwind.config.js": "Extended Tailwind configuration with gaming color palette, Orbitron display font, custom border radii, glow shadows, and pulse-glow animation for energetic gaming aesthetic.",
+  "frontend/src/App.tsx": "Main application component with TanStack Router setup, defining routes for homepage, game detail pages, and Xbox.com embed page wrapped in a shared Layout component.",
+  "frontend/src/components/Layout.tsx": "Shared layout component with sticky header featuring Game Hub branding and Xbox.com navigation link, hero banner image, main content outlet, and footer with external platform links, social links, and caffeine.ai attribution.",
+  "frontend/src/components/GameCard.tsx": "Reusable game card component displaying thumbnail, title, genre badge, description, and rating with hover effects and navigation to detail page.",
+  "frontend/src/components/GenreFilter.tsx": "Genre filter component with buttons for All, Action, Puzzle, Adventure, and Strategy genres with active state styling and glow effects.",
+  "frontend/src/pages/HomePage.tsx": "Homepage displaying game grid with genre filtering, loading states, error handling, and empty state messaging using React Query data.",
+  "frontend/src/pages/GameDetailPage.tsx": "Game detail page showing full game information including large thumbnail, title, genre, rating, description, and metadata with back navigation.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for fetching all games, games by genre, individual game details, and top-rated games from the backend actor.",
+  "frontend/src/pages/XboxEmbedPage.tsx": "Xbox.com embed page component that displays the Xbox website in an iframe with appropriate security attributes, informational alert, and fallback link if embedding is blocked.",
+  "frontend/index.html": "HTML entry point with enhanced SEO meta tags including Open Graph and Twitter card metadata for better social sharing and search engine optimization, works with any deployment URL."
+}
